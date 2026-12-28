@@ -20,7 +20,7 @@ Leitor da Bíblia em português com diário pessoal. É um PWA: pode ser instala
 - Busca por palavra ou referência
 - Quatro planos de leitura
 - Diário com perguntas, anotações, respostas e práticas
-- Temas claro, sépia e escuro, com ajuste do tamanho da letra
+- Tema escuro por padrão, com opção de claro ou sépia, e ajuste do tamanho da letra
 - Leitura em voz alta, com a voz instalada no aparelho
 - Ilustrações em parte dos capítulos
 
