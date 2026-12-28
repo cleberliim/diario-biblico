@@ -1,5 +1,5 @@
-const CACHE='diario-e8b3c6c072';
-const ARQUIVOS=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png'];
+const CACHE='diario-08c704b0a0';
+const ARQUIVOS=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png','versoes/nvv.js','versoes/blt.js','versoes/tft.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ARQUIVOS.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('diario-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 // arquivos do app saem do aparelho; as imagens de outros sites são guardadas pelo próprio app
