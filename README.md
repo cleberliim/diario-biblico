@@ -1,4 +1,4 @@
-# Meu Diário Bíblico
+# Diário da Palavra
 
 Leitor da Bíblia em português com diário pessoal. É um PWA: pode ser instalado no celular ou no computador e funciona sem internet.
 
